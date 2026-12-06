@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "abb3d2d9b48ec094df6cf3ba77a9d43ef395d635",
+    "author": "mark padgham <mark.padgham@email.com>",
+    "time": "2026-11-06T09:32:24Z",
+    "files": 1,
+    "merge": true,
+    "message": "Merge pull request #109 from mpadge/dependabot/github_actions/JamesIves/github-pages-deploy-action-4.9.0\n\nBump JamesIves/github-pages-deploy-action from 4.8.0 to 4.9.0"
+  },
+  "repo": "https://github.com/ropensci-review-tools/autotest",
+  "pkg": "autotest",
+  "time": "2026-12-06T13:52:56Z"
+}
